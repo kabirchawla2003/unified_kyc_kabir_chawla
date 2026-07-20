@@ -1,0 +1,471 @@
+[
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\aadhaar__161043489311472_jpg.rf.S6PR4wcLxLuNahllNjDq.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\aadhaar__161043489311472_jpg.rf.S6PR4wcLxLuNahllNjDq__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "aadhaar",
+      "confidence": 0.9977413415908813,
+      "probabilities": {
+        "aadhaar": 0.9977413415908813,
+        "pan": 0.0022587296552956104
+      }
+    },
+    "fields": [
+      {
+        "label": "PII number",
+        "confidence": 0.9988019466400146,
+        "bbox_xyxy": [
+          182.2883758544922,
+          97.30990600585938,
+          673.7561645507812,
+          172.69061279296875
+        ],
+        "ocr": {
+          "text": "7925 2667 3609",
+          "format_valid": true,
+          "normalized": "792526673609"
+        }
+      },
+      {
+        "label": "PII number",
+        "confidence": 0.9983298182487488,
+        "bbox_xyxy": [
+          206.32537841796875,
+          791.7058715820312,
+          544.4830322265625,
+          876.4176025390625
+        ],
+        "ocr": {
+          "text": "7925 2667 3609",
+          "format_valid": true,
+          "normalized": "792526673609"
+        }
+      },
+      {
+        "label": "dob",
+        "confidence": 0.9961448907852173,
+        "bbox_xyxy": [
+          207.23512268066406,
+          677.5474853515625,
+          577.2476196289062,
+          732.9423828125
+        ],
+        "ocr": {
+          "text": "245 %058j86 Year 0t Birtn 1975",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.9934831261634827,
+        "bbox_xyxy": [
+          219.9996337890625,
+          518.499267578125,
+          354.9287109375,
+          567.8388061523438
+        ],
+        "ocr": {
+          "text": "o Illa Srinu",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.3795133999992686,
+      "ocr_seconds": 0.8902282000017294,
+      "total_seconds": 1.269741600000998
+    }
+  },
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\aadhaar__161045010911824_jpg.rf.71YwzDxwJpwxaWD6EOb0.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\aadhaar__161045010911824_jpg.rf.71YwzDxwJpwxaWD6EOb0__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "aadhaar",
+      "confidence": 0.9956164360046387,
+      "probabilities": {
+        "aadhaar": 0.9956164360046387,
+        "pan": 0.004383568651974201
+      }
+    },
+    "fields": [
+      {
+        "label": "PII number",
+        "confidence": 0.998415470123291,
+        "bbox_xyxy": [
+          688.7899780273438,
+          933.778076171875,
+          1542.436767578125,
+          1088.25
+        ],
+        "ocr": {
+          "text": "3005 3517 2984",
+          "format_valid": true,
+          "normalized": "300535172984"
+        }
+      },
+      {
+        "label": "dob",
+        "confidence": 0.9609123468399048,
+        "bbox_xyxy": [
+          673.172607421875,
+          554.3240966796875,
+          1870.0008544921875,
+          678.3294677734375
+        ],
+        "ocr": {
+          "text": "3 (ene CCCicddd 0ppg 56e IDOB : 07/05/1981",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.9132570028305054,
+        "bbox_xyxy": [
+          685.2338256835938,
+          376.9147033691406,
+          1836.4737548828125,
+          488.25250244140625
+        ],
+        "ocr": {
+          "text": "@spg@ tTugwri atrjsii",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.6428046822547913,
+        "bbox_xyxy": [
+          732.2555541992188,
+          459.06317138671875,
+          1809.224609375,
+          574.8778686523438
+        ],
+        "ocr": {
+          "text": "coo U Utroo Sead adn Senthil Ramkumar Veerasamy",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.40121730000100797,
+      "ocr_seconds": 3.987367699999595,
+      "total_seconds": 4.388585000000603
+    }
+  },
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\aadhaar__161045345817153_jpg.rf.ehg0TWFTNESFWgVeeWvK.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\aadhaar__161045345817153_jpg.rf.ehg0TWFTNESFWgVeeWvK__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "aadhaar",
+      "confidence": 0.7831688523292542,
+      "probabilities": {
+        "aadhaar": 0.7831688523292542,
+        "pan": 0.21683111786842346
+      }
+    },
+    "fields": [
+      {
+        "label": "PII number",
+        "confidence": 0.9877866506576538,
+        "bbox_xyxy": [
+          1027.3387451171875,
+          1027.111328125,
+          1398.0052490234375,
+          1092.3248291015625
+        ],
+        "ocr": {
+          "text": "4603 4687 9295",
+          "format_valid": true,
+          "normalized": "460346879295"
+        }
+      },
+      {
+        "label": "dob",
+        "confidence": 0.9743966460227966,
+        "bbox_xyxy": [
+          1015.6443481445312,
+          794.7390747070312,
+          1325.3653564453125,
+          827.322509765625
+        ],
+        "ocr": {
+          "text": "Celronea QoWSDOB: 03/04/1980",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.8009030222892761,
+        "bbox_xyxy": [
+          995.3908081054688,
+          754.3840942382812,
+          1158.1256103515625,
+          795.6904296875
+        ],
+        "ocr": {
+          "text": "Vnnnealsee Marakan 0",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "dob",
+        "confidence": 0.5115078687667847,
+        "bbox_xyxy": [
+          1015.2955932617188,
+          779.8753051757812,
+          1345.07763671875,
+          842.1051635742188
+        ],
+        "ocr": {
+          "text": "Maeeene e Masaran 6 DplMDDOB: 03/04/1980 EMALE",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.42249939999965136,
+      "ocr_seconds": 1.0165480999967258,
+      "total_seconds": 1.4390474999963772
+    }
+  },
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\pan__160468177163878_jpg.rf.18a57052290d198363b493f29f9286ec.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\pan__160468177163878_jpg.rf.18a57052290d198363b493f29f9286ec__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "pan",
+      "confidence": 0.9995423555374146,
+      "probabilities": {
+        "aadhaar": 0.0004577243817038834,
+        "pan": 0.9995423555374146
+      }
+    },
+    "fields": [
+      {
+        "label": "dob",
+        "confidence": 0.995848536491394,
+        "bbox_xyxy": [
+          35.2830810546875,
+          346.7697448730469,
+          221.2418212890625,
+          385.4626770019531
+        ],
+        "ocr": {
+          "text": "03/03/1995",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "PII number",
+        "confidence": 0.9911283254623413,
+        "bbox_xyxy": [
+          40.8542594909668,
+          427.4294738769531,
+          282.61395263671875,
+          484.85064697265625
+        ],
+        "ocr": {
+          "text": "FLVPS2713F",
+          "format_valid": true,
+          "normalized": "FLVPS2713F"
+        }
+      },
+      {
+        "label": "father name",
+        "confidence": 0.9863763451576233,
+        "bbox_xyxy": [
+          43.20478057861328,
+          264.1808166503906,
+          513.6589965820312,
+          322.4826965332031
+        ],
+        "ocr": {
+          "text": "IRENGBAM IBOCHOUBA SINGIH",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.9762110710144043,
+        "bbox_xyxy": [
+          34.731285095214844,
+          179.49468994140625,
+          434.0968017578125,
+          233.802490234375
+        ],
+        "ocr": {
+          "text": "IRENGBAM AKHIL SinGH",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.393816899999365,
+      "ocr_seconds": 0.635695000000851,
+      "total_seconds": 1.029511900000216
+    }
+  },
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\pan__160499258934740_jpg.rf.89d23f381d2b07b840217a7bcacfb4ce.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\pan__160499258934740_jpg.rf.89d23f381d2b07b840217a7bcacfb4ce__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "pan",
+      "confidence": 0.9997901320457458,
+      "probabilities": {
+        "aadhaar": 0.00020986747404094785,
+        "pan": 0.9997901320457458
+      }
+    },
+    "fields": [
+      {
+        "label": "dob",
+        "confidence": 0.9990155696868896,
+        "bbox_xyxy": [
+          25.758127212524414,
+          210.3496856689453,
+          171.9638214111328,
+          246.08631896972656
+        ],
+        "ocr": {
+          "text": "23/06/1969",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "PII number",
+        "confidence": 0.9984384179115295,
+        "bbox_xyxy": [
+          21.5057430267334,
+          276.4407653808594,
+          233.3004150390625,
+          319.60931396484375
+        ],
+        "ocr": {
+          "text": "APAPB1943A",
+          "format_valid": true,
+          "normalized": "APAPB1943A"
+        }
+      },
+      {
+        "label": "father name",
+        "confidence": 0.9953809976577759,
+        "bbox_xyxy": [
+          31.675004959106445,
+          171.4182586669922,
+          271.5587463378906,
+          206.9246063232422
+        ],
+        "ocr": {
+          "text": "VEERARAGHAVAN",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.9920461177825928,
+        "bbox_xyxy": [
+          29.172012329101562,
+          126.38603210449219,
+          178.19151306152344,
+          160.74221801757812
+        ],
+        "ocr": {
+          "text": "GV BALAJI",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.34855789999710396,
+      "ocr_seconds": 0.349562600000354,
+      "total_seconds": 0.698120499997458
+    }
+  },
+  {
+    "input": "D:\\Unified newgen\\unified.coco\\test\\pan__161012552049349_jpg.rf.ce7fcff7dd43fd12be1f56811a287379.jpg",
+    "visualization": "D:\\Unified newgen\\artifacts\\final_epoch8_inference\\pan__161012552049349_jpg.rf.ce7fcff7dd43fd12be1f56811a287379__prediction.jpg",
+    "runtime_device": "cpu",
+    "cuda_visible": false,
+    "document": {
+      "class": "pan",
+      "confidence": 0.9997031092643738,
+      "probabilities": {
+        "aadhaar": 0.00029686253401450813,
+        "pan": 0.9997031092643738
+      }
+    },
+    "fields": [
+      {
+        "label": "dob",
+        "confidence": 0.9992903470993042,
+        "bbox_xyxy": [
+          45.44607162475586,
+          413.971435546875,
+          302.8414611816406,
+          477.21417236328125
+        ],
+        "ocr": {
+          "text": "24/11/1990",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "PII number",
+        "confidence": 0.9977524876594543,
+        "bbox_xyxy": [
+          41.60478591918945,
+          525.3795166015625,
+          363.38531494140625,
+          596.2035522460938
+        ],
+        "ocr": {
+          "text": "BTipd6797D",
+          "format_valid": true,
+          "normalized": "BTIPD6797D"
+        }
+      },
+      {
+        "label": "father name",
+        "confidence": 0.9954597353935242,
+        "bbox_xyxy": [
+          58.110809326171875,
+          311.66815185546875,
+          501.97552490234375,
+          383.672607421875
+        ],
+        "ocr": {
+          "text": "GOPAL DARSHANAM",
+          "format_valid": null
+        }
+      },
+      {
+        "label": "name",
+        "confidence": 0.9930047392845154,
+        "bbox_xyxy": [
+          63.47053527832031,
+          211.32977294921875,
+          714.440185546875,
+          284.765625
+        ],
+        "ocr": {
+          "text": "Fu DARSHANAM MADHU SUDHAN",
+          "format_valid": null
+        }
+      }
+    ],
+    "timing": {
+      "model_seconds": 0.35082429999965825,
+      "ocr_seconds": 0.9967166999995243,
+      "total_seconds": 1.3475409999991825
+    }
+  }
+]

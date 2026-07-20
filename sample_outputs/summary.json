@@ -1,0 +1,6 @@
+{
+  "images": 6,
+  "runtime_device": "cpu",
+  "mean_model_latency_ms": 382.7381999993425,
+  "mean_ocr_latency_ms": 1312.68638333313
+}

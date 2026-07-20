@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "dataset_root": "unified.coco",
+  "model": {
+    "backbone": "mobilenet_v3_large",
+    "pretrained": true,
+    "num_document_classes": 2,
+    "num_field_classes": 5,
+    "classification_loss_weight": 0.5
+  },
+  "data": {
+    "train_batch_size": 2,
+    "eval_batch_size": 2,
+    "num_workers": 0,
+    "balance_document_classes": true,
+    "min_size": 384,
+    "max_size": 512,
+    "stride": 32
+  },
+  "training": {
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "output_dir": "artifacts/training"
+  },
+  "evaluation": {
+    "score_threshold": 0.5,
+    "iou_threshold": 0.5
+  }
+}

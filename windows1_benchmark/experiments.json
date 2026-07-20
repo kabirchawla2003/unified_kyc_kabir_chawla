@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "dataset_root": "unified.coco",
+  "epochs": 3,
+  "batch_size": 1,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "min_size": 384,
+  "max_size": 512,
+  "score_threshold": 0.5,
+  "iou_threshold": 0.5,
+  "classification_loss_weight": 0.5,
+  "loss_variants": [
+    {"name": "ce", "type": "cross_entropy", "weight": 0.5},
+    {"name": "focal", "type": "focal", "weight": 0.5, "gamma": 2.0},
+    {"name": "smoothce", "type": "label_smoothing", "weight": 0.5, "label_smoothing": 0.05}
+  ],
+  "ignore_sign": true,
+  "backbones": [
+    "mobilenetv3_large_100", "efficientnet_b0", "resnet18",
+    "mobilenetv3_small_100", "efficientnet_b1", "resnet34",
+    "regnetx_008", "efficientnet_b2", "resnet50", "convnext_tiny"
+  ],
+  "detectors": ["fcos", "retinanet", "fasterrcnn"]
+}

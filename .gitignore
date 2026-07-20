@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Public source links and deterministic preparation scripts are provided;
+# raw identity-document images must not be committed.
+aadhar.coco/
+pan.coco/
+unified.coco/
+unified_aug50.coco/
+*.coco.zip

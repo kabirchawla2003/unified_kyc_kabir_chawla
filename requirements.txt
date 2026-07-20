@@ -1,0 +1,5 @@
+numpy==2.3.5
+Pillow==11.3.0
+psutil==7.0.0
+timm==1.0.24
+easyocr==1.7.2
