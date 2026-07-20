@@ -222,3 +222,6 @@ possible background regions.
 
 - **Source annotations are noisy and incomplete:** some expected fields are
   missing, duplicated, overlapping, or inconsistently bounded.
+
+- **Hardware limitations:** due to hardware limitations, I could not explore
+  contour-based preprocessing or make more extensive changes to the dataset.
